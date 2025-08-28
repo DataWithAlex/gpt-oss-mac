@@ -1,0 +1,8 @@
+{
+  "name": "gpt-oss-local",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {}
+  },
+  "postCreateCommand": "python -m venv .venv && . .venv/bin/activate && pip install -e ."
+}
